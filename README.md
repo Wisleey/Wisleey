@@ -16,6 +16,26 @@ Desenvolvo aplicações web com **Java, Spring Boot, Node.js e React**. Já lide
 | **Front-end** | ![TypeScript, JavaScript, React, Next.js, Tailwind CSS](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark) |
 | **Cloud, dados e entrega** | ![AWS, PostgreSQL, Docker, Git, GitHub](https://skillicons.dev/icons?i=aws,postgres,docker,git,github&theme=dark) |
 
+## 🚀 Projetos em destaque
+
+### Faz Pra Mim · Marketplace de serviços locais
+
+Desenvolvi uma plataforma que conecta clientes a prestadores de serviços. O cliente encontra profissionais por região, compara propostas e negocia pelo chat antes de fechar o contrato.
+
+- Implementei a busca por localização com PostgreSQL e PostGIS e criei APIs REST para pedidos, propostas, contrapropostas e avaliações.
+- Integrei as assinaturas à Stripe e validei a assinatura dos webhooks antes de atualizar o acesso dos usuários.
+
+**Tecnologias** · Java 21, Spring Boot, Next.js, TypeScript, PostgreSQL, PostGIS e Stripe
+
+### Minhas Comissões · Controle de comissões parceladas
+
+Criei uma aplicação para acompanhar, mês a mês, as comissões combinadas com cada cliente. Em uma única tabela, o usuário registra o nome do cliente, o mês de início, a quantidade de parcelas e o valor de cada uma.
+
+- Reuni a interface e o back-end em um único projeto Next.js com Node.js e PostgreSQL na Neon.
+- Restringi o acesso aos registros por login e separei a criação de contas em uma rota administrativa protegida.
+
+**Tecnologias** · Next.js, Node.js e PostgreSQL na Neon
+
 ## ⚡ Projetos públicos
 
 **[GestorPRO API ↗](https://github.com/Wisleey/gestorpro-api)** · Java 21, Spring Boot e PostgreSQL  
@@ -33,6 +53,26 @@ Guia que orienta o agente de código a mapear dependências e avaliar o impacto 
 
 ## 💼 Experiência
 
-- **+Fácil** · Desenvolvi uma loja virtual com checkout sem cadastro. Implementei a reserva de estoque, o cálculo de frete com o Melhor Envio e a atualização dos pedidos por webhooks do Asaas.
-- **WeGuide** · Como Tech Lead, defini a arquitetura de um marketplace com Node.js e PostgreSQL, revisei código e orientei a equipe. Integrei o Pagar.me para dividir os pagamentos entre os participantes de cada venda.
-- **Bit Soluções** · Desenvolvi fluxos de trabalho no TOTVS Fluig, integrei a assinatura de documentos com a Clicksign e acompanhei as correções da homologação ao monitoramento em produção.
+### +Fácil · Desenvolvedor Full Stack Freelancer
+
+- Desenvolvi uma loja de móveis e eletrônicos com **Java 21, Spring Boot, PostgreSQL, Next.js e TypeScript**. Criei APIs REST para catálogo, carrinho, pedidos e reserva de estoque.
+- Implementei o checkout sem cadastro com cálculo de preços e frete no servidor. Integrei o Melhor Envio para cotações e o Asaas para Pix e cartão, com atualização automática dos pedidos via webhooks.
+- Protegi o checkout com Spring Security, sessões no servidor, cookies HttpOnly e proteção CSRF. Escrevi testes de integração com JUnit e Testcontainers.
+
+### Bit Soluções · Desenvolvedor de Software
+
+- Desenvolvi formulários, widgets e fluxos de trabalho em **JavaScript e TOTVS Fluig** para um projeto do Sebrae.
+- Criei datasets e integrei a Clicksign aos processos de assinatura eletrônica de documentos por meio de APIs REST.
+- Investiguei falhas nos logs, corrigi o código e validei as mudanças com a equipe de QA. Também participei de revisões de código e monitorei o sistema após as implantações.
+
+### WeGuide · Desenvolvedor Full Stack com atuação como Tech Lead
+
+- Defini a arquitetura e os padrões de código de um marketplace. Orientei a equipe nas entregas e desenvolvi os fluxos de cadastro, reservas e compras em **Node.js**.
+- Modelei os dados em **PostgreSQL**, implementei migrações e controlei o acesso às rotas com JWT e cookies.
+- Integrei o Pagar.me ao checkout para processar pagamentos via Pix e cartão e dividir os valores das vendas e as comissões.
+
+### Taurus Trading · Desenvolvedor Full Stack Freelancer
+
+- Desenvolvi uma aplicação de trading com **React, Node.js e Express**. Integrei a API da Taurus para consultar saldos, histórico e transações.
+- Usei **WebSocket e SSE** para atualizar preços e gráficos em tempo real. Ajustei o cache e os limites de requisições com base nas métricas de latência e consumo da API.
+- Documentei os endpoints com Swagger/OpenAPI e testei as requisições no Insomnia.
